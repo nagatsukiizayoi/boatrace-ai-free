@@ -1,6 +1,6 @@
 {
-  "prediction_run_id": "20261203225555",
-  "updated_at": "2026-12-03 22:55:55",
+  "prediction_run_id": "20261205045640",
+  "updated_at": "2026-12-05 04:56:40",
   "stage": "FINAL",
   "stage_usage": {
     "use_weather": true,
